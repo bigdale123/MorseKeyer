@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Morse Keyer</string>
+    <string name="settings_title">Settings</string>
+    <string name="decoded_placeholder">— start keying —</string>
+    <string name="hz_format">%d Hz</string>
+    <string name="wpm_label">SPEED: %d WPM</string>
+    <string name="tone_label">TONE: %d Hz</string>
+</resources>
